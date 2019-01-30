@@ -23,10 +23,6 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 * Spells / Abilities
 * Chat System
 * Other Levels
-* and I'm sure you guys can come up with a lot more!
-
-## Git hub repo
-https://github.com/t3collett/CS428UnrealFPS
 
 ## Team Members
 * Mason Coram
