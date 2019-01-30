@@ -2,11 +2,15 @@
 ## Description
 A simple online First-Person Shooter made with Unreal Engine. Designed to be fast-paced, can include game modes such as Deathmatch, Capture Point, Arena, etc. The goal is to keep the idea simple enough to finish within a semester.
 ## Deliverables
-*#* | Assignement| Progress
-----|---------------------------------------------------------|----------------------------
-1   | [Org Chart](https://github.com/t3collett/CS428UnrealFPS/wiki/Organization-Chart-and-Roles)    | In progress
-
-
+*#* | Assignment| Due date| progress
+----|---------------------------------------------------------|----------------------------------|------
+2   | [Org Chart](https://github.com/t3collett/CS428UnrealFPS/wiki/Organization-Chart-and-Roles) | February 2 |In progress
+3   | [requirements](https://github.com/t3collett/CS428UnrealFPS/wiki/)  |	February 9 | 	not started
+4   | [PERT/Gantt](https://github.com/t3collett/CS428UnrealFPS/wiki/)    |	February 16 | not started
+5   | [arch & design](https://github.com/t3collett/CS428UnrealFPS/wiki/) |	February 23 |not started
+6   | [test/SQA](https://github.com/t3collett/CS428UnrealFPS/wiki/)      |	March 2	|not started
+8   | [WIP demo](https://github.com/t3collett/CS428UnrealFPS/wiki/)      |	March 18 |not started
+9   | [demo and product pitch](https://github.com/t3collett/CS428UnrealFPS/wiki/) | end of semester|not started
 ## Team Organization 
 ### Project Manager (Tyler Bayer)
 ### Chief Architect (Mason Coram)
