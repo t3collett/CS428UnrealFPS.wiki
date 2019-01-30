@@ -15,17 +15,16 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 ## Status Reports
 Report| Due date
 ------|---------
-[Status Report 01] | February 2
-[Status Report 02] | February 9
-[Status Report 03] | February 16
-[Status Report 04] | February 23
-[Status Report 05] | March 2
-[Status Report 06] | March 9
-[Status Report 07] | March 16
-[Status Report 08] | March 23
-[Status Report 09] | April 6
-[Status Report 10] | April 13
-
+[[Status Report 01]] | February 2
+[[Status Report 02]] | February 9
+[[Status Report 03]] | February 16
+[[Status Report 04]] | February 23
+[[Status Report 05]] | March 2
+[[Status Report 06]] | March 9
+[[Status Report 07]] | March 16
+[[Status Report 08]] | March 23
+[[Status Report 09]] | April 6
+[[Status Report 10]] | April 13
 ## Team Organization 
 ### Project Manager (Tyler Bayer)
 ### Chief Architect (Mason Coram)
