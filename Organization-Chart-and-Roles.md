@@ -1,4 +1,6 @@
-## Team Organization 
+## Organization Chart
+
+## Team Roles 
 ### Project Manager (Tyler Bayer)
 ### Chief Architect (Mason Coram)
 ### Quality Assurance Engineer (Matthew Martindale)
