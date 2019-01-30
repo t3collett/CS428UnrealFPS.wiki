@@ -25,14 +25,7 @@ Report| Due date
 [[Status Report 08]] | March 23
 [[Status Report 09]] | April 6
 [[Status Report 10]] | April 13
-## Team Organization 
-### Project Manager (Tyler Bayer)
-### Chief Architect (Mason Coram)
-### Quality Assurance Engineer (Matthew Martindale)
-### Level Designer (Torstein Collett)
-* Responsible for designing multiple levels
-* Reports to the Project manager and the Chief Architect
-* Make sure user interaction with the game works smoothly
+
 ## Required Tasks
 * Designing Menus, Options, Title Screen, etc.
 * Level Design (Torstein Collett)
