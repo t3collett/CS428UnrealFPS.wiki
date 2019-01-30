@@ -5,12 +5,12 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 *#* | Assignment| Due date| progress
 ----|---------------------------------------------------------|----------------------------------|------
 2   | [Org Chart](https://github.com/t3collett/CS428UnrealFPS/wiki/Organization-Chart-and-Roles) | February 2 |In progress
-3   | [requirements](https://github.com/t3collett/CS428UnrealFPS/wiki/)  |	February 9 | 	not started
-4   | [PERT/Gantt](https://github.com/t3collett/CS428UnrealFPS/wiki/)    |	February 16 | not started
-5   | [arch & design](https://github.com/t3collett/CS428UnrealFPS/wiki/) |	February 23 |not started
-6   | [test/SQA](https://github.com/t3collett/CS428UnrealFPS/wiki/)      |	March 2	|not started
-8   | [WIP demo](https://github.com/t3collett/CS428UnrealFPS/wiki/)      |	March 18 |not started
-9   | [demo and product pitch](https://github.com/t3collett/CS428UnrealFPS/wiki/) | April 15|not started
+3   | [[requirements]]  |	February 9 | 	not started
+4   | [[PERT/Gantt]]    |	February 16 | not started
+5   | [[arch & design]] |	February 23 |not started
+6   | [[test/SQA]]      |	March 2	|not started
+8   | [[WIP demo]]     |	March 18 |not started
+9   | [[demo and product pitch]] | April 15|not started
 
 ## Status Reports
 Report| Due date
