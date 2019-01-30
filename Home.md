@@ -4,7 +4,7 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 ## Deliverables
 *#* | Assignement| Progress
 ----|---------------------------------------------------------|----------------------------
-1   | [Org Chart](https://github.com/t3collett/CS428UnrealFPS/wiki/)    | In progress
+1   | [Org Chart](https://github.com/t3collett/CS428UnrealFPS/wiki/Organization-Chart-and-Roles)    | In progress
 
 
 ## Team Organization 
