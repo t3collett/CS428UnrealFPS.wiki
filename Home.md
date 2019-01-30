@@ -1,6 +1,12 @@
 # UnrealFPS CS 428 Wiki
 ## Description
 A simple online First-Person Shooter made with Unreal Engine. Designed to be fast-paced, can include game modes such as Deathmatch, Capture Point, Arena, etc. The goal is to keep the idea simple enough to finish within a semester.
+## Deliverables
+*#* | Assignement| Progress
+----|---------------------------------------------------------|----------------------------
+1   | [Org Chart](https://github.com/t3collett/CS428UnrealFPS/wiki/)    | In progress
+
+
 ## Team Organization 
 ### Project Manager (Tyler Bayer)
 ### Chief Architect (Mason Coram)
