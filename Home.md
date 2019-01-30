@@ -10,7 +10,22 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 5   | [arch & design](https://github.com/t3collett/CS428UnrealFPS/wiki/) |	February 23 |not started
 6   | [test/SQA](https://github.com/t3collett/CS428UnrealFPS/wiki/)      |	March 2	|not started
 8   | [WIP demo](https://github.com/t3collett/CS428UnrealFPS/wiki/)      |	March 18 |not started
-9   | [demo and product pitch](https://github.com/t3collett/CS428UnrealFPS/wiki/) | end of semester|not started
+9   | [demo and product pitch](https://github.com/t3collett/CS428UnrealFPS/wiki/) | April 15|not started
+
+## Status Reports
+Report| Due date
+------|---------
+[Status Report 01] | February 2
+[Status Report 02] | February 9
+[Status Report 03] | February 16
+[Status Report 04] | February 23
+[Status Report 05] | March 2
+[Status Report 06] | March 9
+[Status Report 07] | March 16
+[Status Report 08] | March 23
+[Status Report 09] | April 6
+[Status Report 10] | April 13
+
 ## Team Organization 
 ### Project Manager (Tyler Bayer)
 ### Chief Architect (Mason Coram)
