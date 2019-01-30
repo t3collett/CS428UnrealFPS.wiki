@@ -1,5 +1,5 @@
 ## Organization Chart
-
+<put chart here>
 ## Team Roles 
 ### Project Manager (Tyler Bayer)
 ### Chief Architect (Mason Coram)
