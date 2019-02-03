@@ -1,5 +1,5 @@
 ## Organization Chart
-![](https://drive.google.com/open?id=1pEtlSNshNlSsI_ErKyAWNsnWE-Bg4lbO)
+Dystopia (1).png
 
 ## Team Roles 
 ### Project Manager (Tylor Bayer)
