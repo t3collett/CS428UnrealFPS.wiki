@@ -1,8 +1,8 @@
 ## Organization Chart
-`put chart here`
+![](https://drive.google.com/open?id=1pEtlSNshNlSsI_ErKyAWNsnWE-Bg4lbO)
 
 ## Team Roles 
-### Project Manager (Tyler Bayer)
+### Project Manager (Tylor Bayer)
 ### Chief Architect (Mason Coram)
 ### Quality Assurance Engineer (Matthew Martindale)
 ### Level Designer (Torstein Collett)
