@@ -3,8 +3,10 @@
 
 ## Team Roles 
 ### Project Manager/Network Designer (Tylor Bayer)
+* Work with Chief Architect to come up with deliverables and deadlines for team.
+* Make sure tasks are effectively completed on time.
+* Develop multiplayer backend for the game using the Steam API's in UE4.
 ### Chief Architect/Gameplay Designer (Mason Coram)
-* Come up with deliverables for team members to have as a deadline depending on their tasks.
 * Assisting everyone with their specific tasks through guidance, research, developing along with them.
 * Animation rigging
 * Gameplay mechanics: shooting, collision, health, death, respawn
