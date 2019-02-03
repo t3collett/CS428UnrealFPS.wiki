@@ -15,7 +15,7 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 ## Status Reports
 Report| Due date
 ------|---------
-[[Status Report 01]] | February 2
+[Status Report 01](https://docs.google.com/spreadsheets/d/1R3Htm1uxQGuEQaj1WEUAGwMoxjiXKziN_MX6PREwneg/edit?usp=sharing) | February 2
 [[Status Report 02]] | February 9
 [[Status Report 03]] | February 16
 [[Status Report 04]] | February 23
