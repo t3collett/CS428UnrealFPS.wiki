@@ -1,5 +1,5 @@
 ## Organization Chart
-Dystopia (1).png
+![Org Chart](https://github.com/t3collett/CS428UnrealFPS/blob/master/Content/Misc/OrgChart.png)
 
 ## Team Roles 
 ### Project Manager (Tylor Bayer)
