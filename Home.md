@@ -2,7 +2,7 @@
 ## Description
 A simple online First-Person Shooter made with Unreal Engine. Designed to be fast-paced, can include game modes such as Deathmatch, Capture Point, Arena, etc. The goal is to keep the idea simple enough to finish within a semester.
 ## Deliverables
-*#* | Assignment| Due date| progress
+*#* | Assignment| Due Date| Progress
 ----|----------------------------|-----------------------|----------------
 2   | [[Org Chart]]              |      February 2       |  In progress
 3   | [[requirements]]           |	February 9       |  not started
@@ -13,7 +13,7 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 9   | [[demo and product pitch]] |      April 15         |  not started
 
 ## Status Reports
-Report| Due date
+Report| Due Date
 ------|---------
 [Status Report 01](https://docs.google.com/spreadsheets/d/1R3Htm1uxQGuEQaj1WEUAGwMoxjiXKziN_MX6PREwneg/edit?usp=sharing) | February 2
 [[Status Report 02]] | February 9
