@@ -22,9 +22,9 @@
 * Dying & Respawning
 
 
-## Final:
+## Final Product:
 ### Network:
-* Game holding up to 8 players
+* Game holding at least 8 players
 * Lobby where players can wait until starting a game
 * Full game working with Battling other players, die and respawn correctly
 
