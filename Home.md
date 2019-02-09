@@ -5,7 +5,7 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 *#* | Assignment| Due Date| Progress
 ----|----------------------------|-----------------------|----------------
 2   | [[Org Chart]]              |      February 2       |  Complete
-3   | [[requirements]]           |	February 9       |  in Progress
+3   | [[requirements]]           |	February 9       |  Complete
 4   | [[PERT/Gantt]]             |	February 16      |  not started
 5   | [[arch & design]]          |	February 23      |  not started
 6   | [[test/SQA]]               |	March 2	         |  not started
