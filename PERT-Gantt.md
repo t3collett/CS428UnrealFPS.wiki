@@ -1,4 +1,4 @@
 # PERT
-![PERT pdf not found...](https://github.com/t3collett/CS428UnrealFPS/blob/master/Content/Misc/pert.png)
+![PERT chart png not found...](https://github.com/t3collett/CS428UnrealFPS/blob/master/Content/Misc/pert.png)
 # Gant
-![Gant pdf not found...](https://github.com/t3collett/CS428UnrealFPS/blob/master/Content/Misc/gant.png)
+![Gant chart png found...](https://github.com/t3collett/CS428UnrealFPS/blob/master/Content/Misc/gant.png)
