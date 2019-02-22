@@ -5,5 +5,13 @@ The aim of our project is to create a fast-paced, movement-oriented, first-perso
 ## System Architecture
 ![Image Not Found](https://github.com/t3collett/CS428UnrealFPS/blob/master/Content/Misc/Unreal%20FPS%20Architecture.png)
 ## Divisions
-### Client Side
-### Server Side
+### Gameplay Team
+*Responsible for character animations, visuals, movement, abilities, weapons, collisions, inputs
+### Network Team
+*Responsible for assigning player controllers to all clients, and multiplayer interaction
+### Design and Level Team
+*Responsible for designing and implementing the level
+### Game Design Principles
+Unreal FPS separates itself form the conventional first-person shooters by not being solely based on weapons and who sees each other first, but introduces a new dynamic by providing abilities which allow for many movement choices. This approach adds a new twist to an old classic, giving it a more fast-paced and chaotic experience.
+## Technology Used
+This project is entirely based in Unreal Engine 4. We will mainly be using blueprint design but will also use C++ classes when implementing gameplay.
