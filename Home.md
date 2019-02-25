@@ -7,10 +7,10 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 2   | [[Org Chart]]              |      February 2       |  Complete
 3   | [[Requirements]]           |	February 9       |  Complete
 4   | [[PERT/Gantt]]             |	February 16      |  not started
-5   | [arch & design](https://github.com/t3collett/CS428UnrealFPS/wiki/arch-&-design)         |	February 23      |  not started
-6   | [[test/SQA]]               |	March 2	         |  not started
+5   | [[Arch & Design]]          |	February 23      |  not started
+6   | [[Test/SQA]]               |	March 2	         |  not started
 8   | [[WIP demo]]               |	March 18         |  not started
-9   | [[demo and product pitch]] |      April 15         |  not started
+9   | [[Demo and Product Pitch]] |      April 15         |  not started
 
 ## Status Reports
 Report| Due Date
