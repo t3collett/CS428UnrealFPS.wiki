@@ -18,7 +18,7 @@ Report| Due Date
 [Status Report 01](https://docs.google.com/spreadsheets/d/1R3Htm1uxQGuEQaj1WEUAGwMoxjiXKziN_MX6PREwneg/edit?usp=sharing) | February 2
 [Status Report 02](https://docs.google.com/spreadsheets/d/18Fy9bc6uqAREXuP9k5tYH-K9yKQSWdDy4VN0ytronyU/edit?usp=sharing) | February 9
 [Status Report 03](https://docs.google.com/spreadsheets/d/1GQdQKgWoaxs3ekOnG0uTgQ7-LWJToPqyr6SHgXdatuw/edit?usp=sharing) | February 16
-[[Status Report 04]] | February 23
+[Status Report 04](https://docs.google.com/spreadsheets/d/1F1yBwiqOhucTtiRraJ7P67TvhkD4GyJsyhUKC4SzHf8/edit?usp=sharing) | February 23
 [[Status Report 05]] | March 2
 [[Status Report 06]] | March 9
 [[Status Report 07]] | March 16
