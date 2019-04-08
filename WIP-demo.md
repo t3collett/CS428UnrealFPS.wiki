@@ -1,1 +1,1 @@
-Work in Progress demonstration was presented during class.
+Work in Progress demonstration video was presented during class.
