@@ -9,8 +9,8 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 4   | [[PERT/Gantt]]             |	February 16      |  Complete
 5   | [Arch & Design](https://github.com/t3collett/CS428UnrealFPS/wiki/Arch-&-Design)          |	February 23      |  Complete
 6   | [[Test/SQA]]               |	March 2	         |  Complete
-8   | [[WIP demo]]               |	March 18         |  In Progress
-9   | [[Demo and Product Pitch]] |      April 15         |  not started
+8   | [[WIP demo]]               |	March 18         |  Complete
+9   | [[Demo and Product Pitch]] |      April 15         |  In Progess
 
 ## Status Reports
 Report| Due Date
@@ -23,7 +23,7 @@ Report| Due Date
 [Status Report 06](https://docs.google.com/spreadsheets/d/1xxyPX52g_Z4uOnMAwWQZcjNYFs3DnTP-HufxwgvxPfY/edit?usp=sharing) | March 9
 [Status Report 07](https://docs.google.com/spreadsheets/d/1LTsPOrGbpLP3vsmepvfY-rgKxAygWkc5KKKthH1ywZk/edit?usp=sharing) | March 16
 [Status Report 08](https://docs.google.com/spreadsheets/d/1488Xp0PEwgASJA4S8DlRd2Ao4bXV-W7tNoRLo5H12BE/edit?usp=sharing)| March 23
-[[Status Report 09]] | April 6
+[Status Report 09](https://docs.google.com/spreadsheets/d/1u_wu7WsZWH6MDBcPB0bx3tjTBYbnbliP___2p765PzI/edit?usp=sharing)| April 6
 [[Status Report 10]] | April 13
 
 ## Required Tasks
