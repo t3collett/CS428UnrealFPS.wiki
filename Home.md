@@ -24,7 +24,7 @@ Report| Due Date
 [Status Report 07](https://docs.google.com/spreadsheets/d/1LTsPOrGbpLP3vsmepvfY-rgKxAygWkc5KKKthH1ywZk/edit?usp=sharing) | March 16
 [Status Report 08](https://docs.google.com/spreadsheets/d/1488Xp0PEwgASJA4S8DlRd2Ao4bXV-W7tNoRLo5H12BE/edit?usp=sharing)| March 23
 [Status Report 09](https://docs.google.com/spreadsheets/d/1u_wu7WsZWH6MDBcPB0bx3tjTBYbnbliP___2p765PzI/edit?usp=sharing)| April 6
-[[Status Report 10]] | April 13
+[Status Report 10](https://docs.google.com/spreadsheets/d/1JzayD9DkMqpCA4GxAGbGaVh8afArtGOL_umj5bcyPQs/edit?usp=sharing) | April 13
 
 ## Required Tasks
 * Designing Menus, Options, Title Screen, etc.
